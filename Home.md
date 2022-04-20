@@ -2,7 +2,7 @@ Welcome to the pizzaParty wiki! If you want to learn some basic GitHub operation
 
 These instructions do not require any previous knowledge about git or GitHub, but do assume that you have an active GitHub Account, and that you have downloaded the [GitHub Desktop](https://desktop.github.com) software.
 
-For a low-threshold introduction to git and GitHub, including a quick introduction to this repository, a live run-through of some of the commands of your basic git and GitHub workflows, and definitions of concepts like `fork`, `commit`, `push`, and `pull request` check out [this repository's accompanying video lecture](https://play.hb.se/media/0_mvgov641).
+For a low-threshold introduction to git and GitHub, including a quick introduction to this repository, a live run-through of some of the commands of your basic git and GitHub workflows, and definitions of concepts like `fork`, `commit`, `push`, and `pull request` be sure to check out [this repository's accompanying video lecture](https://play.hb.se/media/0_mvgov641).
 
 # Fork This Repository
 
@@ -21,7 +21,7 @@ On the top right of this page (or any page belonging to this repository), you ca
 Now, you can start making changes to your own copy of the repository.
 
 1. Find the repository on your computer (this is where you saved it in 6. above).
-2. Duplicate one of the files (e.g. `the_GOAT.md`)
+2. Duplicate one of the files (e.g. `GOAT.md`)
 3. Open the duplicated file in a text editor (like oXygen, SublimeText, Visual Studio Code, Atom, ...)
 4. Change the filename of the pizza into something unique
 5. Change the pizza's ingredients
@@ -52,7 +52,5 @@ Just above your repository's updated file structure, you can also find some more
 5. Send the pull request
 6. Wait until Wout merges your request into his branch
 7. When you visit the original repository, your changes will be there now!
-
-
 
 
