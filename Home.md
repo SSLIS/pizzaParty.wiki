@@ -2,6 +2,7 @@ Welcome to the pizzaParty wiki! If you want to learn some basic GitHub operation
 
 These instructions do not require any previous knowledge about git or GitHub, but do assume that you have an active GitHub Account, and that you have downloaded the [GitHub Desktop](https://desktop.github.com) software.
 
+For a low-threshold introduction to git and GitHub, including a quick introduction to this repository, a live run-through of some of the commands of your basic git and GitHub workflows, and definitions of concepts like `fork`, `commit`, `push`, and `pull request` check out [this repository's accompanying video lecture](https://play.hb.se/media/0_mvgov641).
 
 # Fork This Repository
 
